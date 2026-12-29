@@ -1,0 +1,31 @@
+POBREVR — FASE 1 (APP ANDROID NATIVO)
+
+IMPORTANTE
+Este pacote contém o CÓDIGO-FONTE Android, não um APK já compilado. Para gerar o APK é necessário Android Studio no PC (ou outro ambiente Android SDK). Não instale APKs de fontes desconhecidas.
+
+COMO GERAR O APK NO WINDOWS
+1. Instale Android Studio pelo site oficial: https://developer.android.com/studio
+2. Extraia este ZIP em uma pasta, por exemplo C:\PobreVR.
+3. Abra Android Studio > Open > selecione a pasta PobreVR_Android_Fase1.
+4. Aguarde o Gradle Sync. Se pedir para instalar Android SDK Platform 35 e Build Tools, aceite.
+5. Menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. Ao terminar, clique em "locate". O APK debug normalmente fica em:
+   app\build\outputs\apk\debug\app-debug.apk
+7. Transfira esse APK para o Galaxy A15 e instale. O Android pode pedir autorização para instalar apps dessa origem.
+
+COMO TESTAR
+1. Abra PobreVR Diagnóstico.
+2. Toque em "Iniciar leitura dos sensores".
+3. Observe se Giroscópio aparece como PRESENTE ou NÃO ENCONTRADO.
+4. Mova o aparelho lentamente e confira se os valores mudam.
+5. Toque em "Verificar câmera traseira e pedir permissão".
+6. Pareie o controle Bluetooth e toque em "Atualizar lista de controles". Pressione botões e mova os analógicos; o app também mostra eventos recebidos.
+7. Toque em "Gerar relatório". Pressione e segure o relatório para selecionar/copiar e envie o texto nesta conversa.
+
+LIMITES DESTA VERSÃO
+- A câmera é enumerada e a permissão é testada; ainda não há preview de vídeo.
+- O controle é detectado quando Android o expõe como gamepad/joystick; alguns controles genéricos usam perfil de teclado.
+- Esta é uma ferramenta de diagnóstico, não o headset/streamer completo.
+- Nenhuma informação é enviada pela internet.
+
+Se o Gradle Sync falhar, envie a mensagem de erro completa ou uma captura da tela.
